@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "716809704592",
+    "project_id": "mobilecomputing-f9477",
+    "storage_bucket": "mobilecomputing-f9477.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:716809704592:android:61164885ebb0bcd4df7415",
+        "android_client_info": {
+          "package_name": "com.example.mobilecomputing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8J6oi0afFoZ5IxqpZFvjG98dmnyL_4MA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
